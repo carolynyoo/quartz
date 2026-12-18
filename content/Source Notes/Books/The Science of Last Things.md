@@ -1,5 +1,5 @@
 ---
-Date:
+Date: 2025-02-20
 Date Read: 2025-02-20
 Author: Ellen Wayland-Smith
 ---

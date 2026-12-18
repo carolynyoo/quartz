@@ -3,7 +3,7 @@ Date Read: 2026-08-27
 Author: Ana Kinsella
 ---
 ## Summary (incl. main characters, stakes, setting)
-Frida and John are long-time collaborators in theater (Frida is an actor and John's "muse"). They have a push-pull relationship as they waver in their career decisions and popularity. The story is one of ambition, judgment, fickleness of audience, and identifying the ever-changing authentic self. 
+Frida and John are long-time collaborators in theater (Frida is an actor and John's "muse"). They have a push-pull relationship as they waver in their career decisions and popularity. The story is one of #ambition, judgment, fickleness of audience, and identifying the ever-changing authentic self. 
 
 ## How I discovered it (rec, why now)
 Read Ana Kinsella's book of essays which is one of my favorites. Eagerly awaited her fiction debut!

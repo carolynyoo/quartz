@@ -1,6 +1,6 @@
 ---
 Date Read: 2026-05-24
-Date:
+Date: 2026-05-24
 Author: Mieko Kanai
 ---
 

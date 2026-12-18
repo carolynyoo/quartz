@@ -1,4 +1,4 @@
-Agnes Callard concept of making change through value shifts, contrasting ambition of making change through goals and acquisitions
+Agnes Callard concept of making change through value shifts, contrasting #ambition of making change through goals and acquisitions
 
 > We “aspire” to self-transformation by trying on the values that we hope one day to possess.
 

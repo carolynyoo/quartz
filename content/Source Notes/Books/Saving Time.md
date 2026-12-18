@@ -1,5 +1,5 @@
 ---
-Date:
+Date: 2026-04-11
 Date Read: 2026-04-11
 Author: Jenny Odell
 ---
@@ -12,7 +12,7 @@ Author: Jenny Odell
 2. Modern workers are achievement-subjects, entrepreneurs under the guise of freedom but trapped in compulsions where self-mastery requires self-policing and busyness is a virtue
 3. Timefulness reimagines time as inseparable from space 
 4. Crip time is "non-linear" time resisting urgency, centering the present moment, tying to chronodiversity 
-5. Life extension comes from the outward ripples of ourselves, recognizing interconnectedness and holding past and future timescales 
+5. Life extension comes from the outward ripples of ourselves, recognizing #interconnectedness and holding past and future timescales 
 
 ## Chapter Notes
 #### Ch 1. Whose Time, Whose Money
@@ -86,7 +86,7 @@ Author: Jenny Odell
 	* Creativity merely "produces *more of the same* form of society"
 		* Ties to my essay [When sharing becomes the creative work](https://cyoo.substack.com/p/when-sharing-becomes-the-creative)
 * Sela James of International Wages for Housework Campaign (Global Women's Strike)
-	* "We really need to have another reason to be together, which is the real conditions of our lives, rather than an individual ambition"
+	* "We really need to have another reason to be together, which is the real conditions of our lives, rather than an individual #ambition"
 * Rebecca Solnit essay
 	* "To keep walking is to keep living, to keep inquiring, and to keep hoping"
 	* "**Many love certainty so much more than possibility that they choose despair, itself a form of certainty that the future is notable and known.** It is neither. To despair is to stop walking, and to stop walking is to fall into despair or those depressions that are both features of the landscape and states of mind—the hole deeper than a rut."

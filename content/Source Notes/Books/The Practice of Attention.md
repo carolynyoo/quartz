@@ -1,5 +1,5 @@
 ---
-Date:
+Date: 2026-05-18
 Date Read: 2026-05-18
 Author: Cody Cook-Parrott
 ---

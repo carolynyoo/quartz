@@ -12,7 +12,7 @@ New release in 2026. I read Chloe Benjamin's first book and really loved it, so 
 
 ## How I felt (thoughts on writing, themes, plot, pacing)
 * Reading this after *American Hagwon* was such a breath of fresh air. The writer had a lot more trust in the reader, with implicit reveals (e.g. I loved that the death of their child was not revealed right away)
-* Loved all the nature facts and emphasis on interconnectedness! Great pairing with [[Braiding Sweetgrass]] and [[Emergent Strategy]]
+* Loved all the nature facts and emphasis on #interconnectedness! Great pairing with [[Braiding Sweetgrass]] and [[Emergent Strategy]]
 * The love story was really beautiful. In every universe there is love.
 * The idea of parents outliving children and aging backwards was mind-blowing. I was really struck by the commitment the author had to this premise, which felt expansive and hopeful to explore even if it might not all be theoretically possible. 
 

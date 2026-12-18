@@ -7,9 +7,10 @@ views:
     order:
       - file.name
       - Date Read
+      - Date
       - Author
     sort:
-      - property: Date Read
-        direction: ASC
       - property: Date
+        direction: DESC
+      - property: Date Read
         direction: ASC

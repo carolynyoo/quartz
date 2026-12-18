@@ -4,7 +4,7 @@ Theory by Martin Buber from his 1923 book of the same title, proposing that exis
 * I in relation to **it**, an object separate from ourselves
 	* Experience, sensation
 * I in relation to **thou**, a relationship without separation [[No Boundary]]
-	* abandonment of sensation, interconnectedness
+	* abandonment of sensation, #interconnectedness
 	* does not have to be with human - can be with object too 
 	* another is not *experienced*, they are *related to*
 	* spoken with the whole being

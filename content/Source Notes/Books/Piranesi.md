@@ -1,5 +1,5 @@
 ---
-Date:
+Date: 2026-04-20
 Date Read: 2026-04-20
 Author: Susanna Clarke
 ---

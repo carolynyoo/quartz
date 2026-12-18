@@ -1,3 +1,6 @@
+---
+Author: Kate Zambreno
+---
 Author: Kate Zambreno
 Read Date: 7/8/2026
 ## Quick Review

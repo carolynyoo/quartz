@@ -1,5 +1,6 @@
 ---
-Date: 7/21/26
+Date:
+Date Read: 2026-07-21
 ---
 
 ## Summary (incl. main characters, stakes, setting)

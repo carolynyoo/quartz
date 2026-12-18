@@ -1,3 +1,6 @@
+---
+Author: adrienne marie brown
+---
 Read Date: April 2026
 ## Summary
 Community organizer, writer, and activist adrienne marie brown shares her principles for enacting change through the concept of emergent strategy. 

@@ -1,5 +1,7 @@
 ---
-Date: 5/18/26
+Date:
+Date Read: 2026-05-18
+Author: Cody Cook-Parrott
 ---
 
 ## Summary in 3 sentences

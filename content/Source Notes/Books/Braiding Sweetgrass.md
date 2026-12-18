@@ -1,5 +1,7 @@
 ---
-Date: 6/17/26
+Date:
+Date Read: 2026-06-17
+Author: Robin Wall Kimmerer
 ---
 ## Summary 
 

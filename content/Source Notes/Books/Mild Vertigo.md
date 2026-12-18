@@ -1,5 +1,7 @@
 ---
 Date Read: 2026-05-24
+Date:
+Author: Mieko Kanai
 ---
 
 ## Summary (incl. main characters, stakes, setting)

@@ -1,5 +1,7 @@
 ---
-Date: 5/17/26
+Date:
+Date Read: 2026-05-17
+Author: Karen Hao
 ---
 
 ## Summary in 3 sentences

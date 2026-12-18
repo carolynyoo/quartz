@@ -1,5 +1,6 @@
 ---
 Date:
+Author: Alexis Pauline Gumbs
 ---
 
 ## Summary in 3 sentences

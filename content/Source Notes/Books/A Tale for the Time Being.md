@@ -1,3 +1,6 @@
+---
+Author: Ruth Ozeki
+---
 ## Summary (incl. main characters, stakes, setting)
 The novel is told from two perspectives—16 year old Nao in Tokyo, who has moved from California and is facing bullying at school and has a suicidal father, and Canadian writer Ruth living on an isolated island with her husband Oliver (supposed to be stand-in for the writer herself?) Ruth finds Nao's diary along with some letters and a watch in a Hello Kitty lunchbox washed up on the shore. She reads Nao's diary at a "real time" pace and finds the story shifting, endings disappearing, etc. 
 

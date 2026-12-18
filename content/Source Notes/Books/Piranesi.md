@@ -1,5 +1,7 @@
 ---
-Date: 4/20/26
+Date:
+Date Read: 2026-04-20
+Author: Susanna Clarke
 ---
 
 ## Summary (incl. main characters, stakes, setting)

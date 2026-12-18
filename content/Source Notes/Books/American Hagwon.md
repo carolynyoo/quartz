@@ -1,5 +1,7 @@
 ---
-Date: 11/21/2026
+Date:
+Date Read: 2026-11-21
+Author: Min Jin Lee
 ---
 
 ## Summary (incl. main characters, stakes, setting)

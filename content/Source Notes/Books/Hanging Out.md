@@ -1,5 +1,7 @@
 ---
-Date: 10/4/2026
+Date:
+Date Read: 2026-10-04
+Author: Sheila Liming
 ---
 
 ## Summary 

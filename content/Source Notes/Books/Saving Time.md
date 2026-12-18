@@ -1,5 +1,7 @@
 ---
-Date: 4/11/2026
+Date:
+Date Read: 2026-04-11
+Author: Jenny Odell
 ---
 
 ## Summary in 3 sentences

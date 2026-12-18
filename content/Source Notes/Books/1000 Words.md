@@ -1,3 +1,6 @@
+---
+Author: Jami Attenberg
+---
 # 1000 Words
 
 Author: Jami Attenberg
